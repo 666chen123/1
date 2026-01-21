@@ -1,0 +1,5 @@
+Flask>=2.0
+requests>=2.0
+cryptography>=3.4
+# Optional (experimental Umbral support):
+# umbral>=0.1.0
